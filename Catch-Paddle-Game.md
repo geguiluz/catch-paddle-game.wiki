@@ -21,7 +21,7 @@ A number of technologies were evaluated to provide the touchless hand control fo
 TODO: Describe the game itself
 
 ## Physics Engine
-In order to handle complex collisions, I made the decision not to program the physics on Vanilla JS, but use an existing library instead. Several options were shallowly looked into, but the one with the better references and more suitable for the project was Box2D, an opensource port from a C++ library (beware of the capitalized methods inherited from the C++ pointer identifiers). Box2D is in fact the physics engine behind Peter Rovio's infamous mobile game Angry Birds (read [article](https://www.geek.com/games/box2d-creator-asks-rovio-for-angry-birds-credit-at-gdc-1321779/))
+In order to handle complex collisions, I made the decision not to program the physics on Vanilla JS, but use an existing library instead. Several options were shallowly looked into, but the one with the better references and more suitable for the project was Box2D, an open source port the original library created by [Erin Catto](https://en.wikipedia.org/wiki/Box2D) in 2007 (beware of the capitalized methods inherited from the C++ pointer identifiers). Box2D is in fact the physics engine behind Peter Rovio's infamous mobile game Angry Birds (read [article](https://www.geek.com/games/box2d-creator-asks-rovio-for-angry-birds-credit-at-gdc-1321779/))
 
 All documentation can be found here:
 * API and all classes documented: http://www.box2dflash.org/docs/2.1a/reference/
