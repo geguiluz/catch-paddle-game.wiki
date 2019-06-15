@@ -18,7 +18,7 @@ A number of technologies were evaluated to provide the touchless hand control fo
 * [LeapMotion hand controller](https://www.leapmotion.com/): This proved to be the best option. Despite the fact that an external device and related drivers are needed for operation, precision and performance are such that it does serve as a very feasible replacement for a traditional gaming control. As a matter of fact, LeapMotion devices are currently being used on VR applications as an auxiliary input device for tracking gestures and interactions with objects in a 3D virtual world. (See the video [here](https://www.youtube.com/watch?v=oZ_53T2jBGg))
 
 ## Game Dynamics
-TODO: Describe the game itself
+The game playing dynamics are very simple: random shapes fall from the top of the screen at random positions. The user must balance all the shapes on top of an horizontal bar before scoring a point. Each one of the shapes dropped on the ground will decrease one of the 4 lives or strikes.
 
 ## Physics Engine
 In order to handle complex collisions, I made the decision not to program the physics on Vanilla JS, but use an existing library instead. Several options were shallowly looked into, but the one with the better references and more suitable for the project was Box2D, an open source port the original library created by [Erin Catto](https://en.wikipedia.org/wiki/Box2D) in 2007 (beware of the capitalized methods inherited from the C++ pointer identifiers). Box2D is in fact the physics engine behind Peter Rovio's infamous mobile game Angry Birds (read [article](https://www.geek.com/games/box2d-creator-asks-rovio-for-angry-birds-credit-at-gdc-1321779/))
